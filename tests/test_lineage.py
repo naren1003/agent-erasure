@@ -23,3 +23,4 @@ def test_deep_chain_no_recursion_error():
   for t in range(2, 5001): 
     lk.register(t, [t - 1]) 
   assert len(lk.key(5000)) == 32
+  
